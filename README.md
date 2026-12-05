@@ -19,7 +19,7 @@
 
 | 文件 | 说明 |
 | :--- | :--- |
-| [AUDIT_REPORT.md](AUDIT_REPORT.md) | 正式版 `1.0.0`（Build `1`）签名 Mach-O 体积、`otool -L` 动态库清单、`nm -u` 零网络/零私有 SPI 核验、Entitlements 与 SHA-256 摘要 |
+| [AUDIT_REPORT.md](AUDIT_REPORT.md) | 正式版 `1.0.0`（Build `2`）签名 Mach-O 体积、`otool -L` 动态库清单、`nm -u` 零网络/零私有 SPI 核验、Entitlements 与 SHA-256 摘要 |
 | [PRIVACY.md](PRIVACY.md) | 中英双语隐私政策与零数据收集声明 |
 | [manifests/Info.plist](manifests/Info.plist) | App Store 正式版 `Info.plist`（零相机/相册/后台/本地网络权限） |
 | [manifests/PrivacyInfo.xcprivacy](manifests/PrivacyInfo.xcprivacy) | Apple 官方 Privacy Manifest（`NSPrivacyTracking = false`、`NSPrivacyCollectedDataTypes = []`） |

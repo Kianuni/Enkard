@@ -11,7 +11,7 @@
 - **双因子硬件加密**：主密码 `PBKDF2-HMAC-SHA256`（≥ 60 万次动态校准）联合 iPhone Secure Enclave 不可导出 P-256 芯片私钥 ECDH，采用 `AES-256-GCM` 信封加密与 `4 KB` 定长块填充。
 - **物理零联网与零同步**：二进制不含任何网络框架与 Socket 符号，显式禁绝 iCloud、系统整机备份、接力（Handoff）、通用剪贴板跨设备广播、第三方键盘及系统写作工具。
 - **日常结账与防窥**：自动识别银联 / Visa / Mastercard / AMEX / JCB / Discover，防截屏安全层展示，限时本机剪贴板（10–60 秒或锁屏自动清空），支持面容 ID 与一键「紧急锁定」。
-- **免费版安全零缩水 + 一次性买断 Pro**：免费版永久支持最多 3 张卡片，享有 100% 完整硬件加密与 `.enkard` 离线加密备份导出能力；`Enkard Pro` 一次性买断（支持家人共享，零订阅、零账号）解锁无限卡片容量与大容量离线备份导入恢复。
+- **基础版完整防护 + 一次性买断 Pro**：基础版永久支持最多 3 张卡片，享有与 Pro 完全一致的硬件加密、安全防护与 `.enkard` 离线备份导出能力；`Enkard Pro` 一次性买断（支持家人共享，无周期订阅、无需账号）解锁不限数量卡片容量与全量离线备份导入恢复。
 
 ---
 
@@ -19,7 +19,7 @@
 
 | 文件 | 说明 |
 | :--- | :--- |
-| [AUDIT_REPORT.md](AUDIT_REPORT.md) | 正式版 `1.0.0`（Build `2`）签名 Mach-O 体积、`otool -L` 动态库清单、`nm -u` 零网络/零私有 SPI 核验、Entitlements 与 SHA-256 摘要 |
+| [AUDIT_REPORT.md](AUDIT_REPORT.md) | 正式版 `1.0.0`（Build `3`）签名 Mach-O 体积、`otool -L` 动态库清单、`nm -u` 零网络/零私有 SPI 核验、Entitlements 与 SHA-256 摘要 |
 | [PRIVACY.md](PRIVACY.md) | 中英双语隐私政策与零数据收集声明 |
 | [manifests/Info.plist](manifests/Info.plist) | App Store 正式版 `Info.plist`（零相机/相册/后台/本地网络权限） |
 | [manifests/PrivacyInfo.xcprivacy](manifests/PrivacyInfo.xcprivacy) | Apple 官方 Privacy Manifest（`NSPrivacyTracking = false`、`NSPrivacyCollectedDataTypes = []`） |

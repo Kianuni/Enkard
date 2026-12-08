@@ -1,8 +1,8 @@
 # Enkard 物理零联网二进制安全审计报告 | Zero-Network Binary Audit Report
 
-- **应用版本 / Version**：`1.0.0`（Build `2`）
+- **应用版本 / Version**：`1.0.0`（Build `3`）
 - **Bundle ID**：`com.kianuni.enkard`
-- **审计日期 / Audit Date**：`2026-12-05`
+- **审计日期 / Audit Date**：`2026-12-08`
 - **目标架构 / Architecture**：`arm64`（iOS 16.0+）
 
 ---
@@ -11,8 +11,8 @@
 
 | 产物 | 字节大小 | SHA-256 |
 | :--- | ---: | :--- |
-| `Enkard.ipa`（Apple Distribution） | `2,417,238` | `85f4e7fcd93bc2aa9e56b727c1c70bd045f47e68d3810a88e065c5f9801412bd` |
-| `Enkard.app/Enkard`（Mach-O `arm64`） | `1,787,568` | `90bf4f37fb829e19e4726cc45ddf42608ec19ef4a0ebc371f9e750656c286e38` |
+| `Enkard.ipa`（Apple Distribution） | `2,417,153` | `276dacbb13776a79c91e29e8b4a6947c103c68961ff994fbbbb9e789a4d81ea7` |
+| `Enkard.app/Enkard`（Mach-O `arm64`） | `1,787,568` | `7bb0e8c4c36a422554843965b7b48dded76c12f0e4377075bd3b33912419e1a5` |
 
 ---
 

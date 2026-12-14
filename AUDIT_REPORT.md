@@ -1,18 +1,20 @@
 # Enkard 物理零联网二进制安全审计报告 | Zero-Network Binary Audit Report
 
-- **应用版本 / Version**：`1.0.0`（Build `3`）
+- **应用版本 / Version**：`1.0.1`（Build `4`）/ `1.0.0`（Build `3`）
 - **Bundle ID**：`com.kianuni.enkard`
-- **审计日期 / Audit Date**：`2026-12-08`
+- **审计日期 / Audit Date**：`2026-12-13`
 - **目标架构 / Architecture**：`arm64`（iOS 16.0+）
 
 ---
 
 ## 1. 签名产物摘要 | Signed Artifact Digests
 
-| 产物 | 字节大小 | SHA-256 |
-| :--- | ---: | :--- |
-| `Enkard.ipa`（Apple Distribution） | `2,417,153` | `276dacbb13776a79c91e29e8b4a6947c103c68961ff994fbbbb9e789a4d81ea7` |
-| `Enkard.app/Enkard`（Mach-O `arm64`） | `1,787,568` | `7bb0e8c4c36a422554843965b7b48dded76c12f0e4377075bd3b33912419e1a5` |
+| 版本 | 产物 | 字节大小 | SHA-256 |
+| :--- | :--- | ---: | :--- |
+| `1.0.1`（Build `4`） | `Enkard.ipa`（Apple Distribution） | `2,409,851` | `477fa145dab69b48a77d1a6a4efe65155c2daa606fce4fffd0cb7e32731dc3df` |
+| `1.0.1`（Build `4`） | `Enkard.app/Enkard`（Mach-O `arm64`） | `1,787,984` | `0d497024bad1ac6ba6c9df69b7184334dfd1732b09dec68f7919674da5d085fd` |
+| `1.0.0`（Build `3`） | `Enkard.ipa`（Apple Distribution） | `2,417,153` | `276dacbb13776a79c91e29e8b4a6947c103c68961ff994fbbbb9e789a4d81ea7` |
+| `1.0.0`（Build `3`） | `Enkard.app/Enkard`（Mach-O `arm64`） | `1,787,568` | `7bb0e8c4c36a422554843965b7b48dded76c12f0e4377075bd3b33912419e1a5` |
 
 ---
 

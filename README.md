@@ -11,7 +11,7 @@
 - **双因子硬件加密**：主密码 `PBKDF2-HMAC-SHA256`（≥ 60 万次动态校准）联合 iPhone Secure Enclave 不可导出 P-256 芯片私钥 ECDH，采用 `AES-256-GCM` 信封加密与 `4 KB` 定长块填充。
 - **物理零联网与零同步**：二进制不含任何网络框架与 Socket 符号，显式禁绝 iCloud、系统整机备份、接力（Handoff）、通用剪贴板跨设备广播、第三方键盘及系统写作工具。
 - **日常结账与防窥**：自动识别银联 / Visa / Mastercard / AMEX / JCB / Discover，防截屏安全层展示，限时本机剪贴板（10–60 秒或锁屏自动清空），支持面容 ID 与一键「紧急锁定」。
-- **基础版完整防护 + 一次性买断 Pro**：基础版永久支持最多 3 张卡片，享有与 Pro 完全一致的硬件加密、安全防护与 `.enkard` 离线备份导出能力；`Enkard Pro` 一次性买断（支持家人共享，无周期订阅、无需账号）解锁不限数量卡片容量与全量离线备份导入恢复。
+- **基础版完整防护 + 一次性买断 Pro**：基础版永久支持最多 3 张卡片，享有与 Pro 完全一致的硬件加密、安全防护与 `.enkard` 离线备份导出能力；`Enkard Pro` 一次性买断（支持家人共享，无周期订阅、无需账号）永久解锁最高 1,000 张大容量卡片存储与全量离线备份导入恢复。
 
 ---
 
@@ -19,7 +19,7 @@
 
 | 文件 | 说明 |
 | :--- | :--- |
-| [AUDIT_REPORT.md](AUDIT_REPORT.md) | 正式版 `1.0.0`（Build `3`）签名 Mach-O 体积、`otool -L` 动态库清单、`nm -u` 零网络/零私有 SPI 核验、Entitlements 与 SHA-256 摘要 |
+| [AUDIT_REPORT.md](AUDIT_REPORT.md) | 正式版 `1.0.1`（Build `4`）与 `1.0.0`（Build `3`）签名 Mach-O 体积、`otool -L` 动态库清单、`nm -u` 零网络/零私有 SPI 核验、Entitlements 与 SHA-256 摘要 |
 | [PRIVACY.md](PRIVACY.md) | 中英双语隐私政策与零数据收集声明 |
 | [manifests/Info.plist](manifests/Info.plist) | App Store 正式版 `Info.plist`（零相机/相册/后台/本地网络权限） |
 | [manifests/PrivacyInfo.xcprivacy](manifests/PrivacyInfo.xcprivacy) | Apple 官方 Privacy Manifest（`NSPrivacyTracking = false`、`NSPrivacyCollectedDataTypes = []`） |
@@ -37,5 +37,5 @@ chmod +x scripts/audit_zero_network.sh
 ## 零联网隐私双件套与同作者生态 | Offline Privacy Suite & Ecosystem
 
 - **卡包资产（Enkard）**：纯离线、零云同步、绑定 Apple Secure Enclave 硬件安全芯片。
-- **日常输入（[Lokey](https://lokeyink.com/)）**：1:1 原生手感的物理零联网中文输入法。支持 26 键全拼（含一笔滑行）、原生双行九宫格 9 键与小鹤/自然码/微软双拼、离线语法增强词库及密码框自动隔离，宿主与键盘扩展均实现 `0` 网络框架、`0` Socket 符号，Mach-O 二进制与权限清单公开可审（[App Store 下载](https://apps.apple.com/app/lokey/id6837653938) · [零联网审计仓](https://github.com/Kianuni/Lokey-Audit) · [55.4 万词白霜语法包](https://github.com/Kianuni/lokey-frost-pack) · [词库合包工坊](https://studio.lokeyink.com/)）。
+- **日常输入（[Lokey](https://lokeyink.com/)）**：1:1 原生手感的物理零联网中文输入法。支持 26 键全拼（含一笔滑行）、原生双行九宫格 9 键与小鹤/自然码/微软/搜狗双拼、离线语法增强词库及密码框自动隔离，宿主与键盘扩展均实现 `0` 网络框架、`0` Socket 符号，Mach-O 二进制与权限清单公开可审（[App Store 下载](https://apps.apple.com/app/lokey/id6837653938) · [零联网审计仓](https://github.com/Kianuni/Lokey-Audit) · [55.4 万词白霜语法包](https://github.com/Kianuni/lokey-frost-pack) · [词库合包工坊](https://studio.lokeyink.com/)）。
 - **联系与反馈**：[Kianuni@proton.me](mailto:Kianuni@proton.me) · [GitHub Issues](https://github.com/Kianuni/Enkard/issues)

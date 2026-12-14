@@ -1,6 +1,6 @@
 # Enkard — 物理零联网安全审计与隐私透明仓 | Zero-Network Security Audit & Privacy Transparency
 
-**Enkard** 是一款绑定 iPhone 物理安全芯片（**Apple Secure Enclave**）的纯离线私人金融卡片保险库（Bundle ID：`com.kianuni.enkard`）。
+**Enkard** 是一款绑定 iPhone 物理安全芯片（**Apple Secure Enclave**）的纯离线私人卡片管理保险库（Bundle ID：`com.kianuni.enkard` · [App Store 下载](https://apps.apple.com/app/id6843255672)）。
 
 本公开仓库为 **Enkard 的零联网安全审计与隐私透明仓**（不含商业应用源码），公开提供正式版权限清单、Apple 隐私清单、`Mach-O` 二进制动态库与符号核验报告及自动化复检脚本，供任何用户与安全研究者独立核验「**0 网络框架、0 Socket 符号、0 云同步、0 第三方 SDK**」。
 

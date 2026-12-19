@@ -38,6 +38,6 @@ chmod +x scripts/audit_zero_network.sh
 
 - **卡包资产（Enkard）**：纯离线、零云同步、绑定 Apple Secure Enclave 硬件安全芯片。
 - **日常输入（[Lokey](https://lokeyink.com/)）**：1:1 原生手感的物理零联网中文输入法。支持 26 键全拼（含一笔滑行）、原生双行九宫格 9 键与小鹤/自然码/微软/搜狗双拼、离线语法增强词库及密码框自动隔离，宿主与键盘扩展均实现 `0` 网络框架、`0` Socket 符号，Mach-O 二进制与权限清单公开可审（[App Store 下载](https://apps.apple.com/app/lokey/id6837653938) · [零联网审计仓](https://github.com/Kianuni/Lokey-Audit) · [55.4 万词白霜语法包](https://github.com/Kianuni/lokey-frost-pack) · [词库合包工坊](https://studio.lokeyink.com/)）。
-- **macOS 防还原脱敏截图（[Cutlo](https://github.com/Kianuni/Cutlo)）**：极简（`~1.6 MB`）、App Sandbox 物理零联网的原生 macOS 截图工具，支持端侧离线自动识别敏感信息与内部像素内存物理清零防大模型还原打码。
+- **macOS 防还原脱敏截图（[Cutlo](https://github.com/Kianuni/Cutlo)）**：极简（`476 KB DMG / < 1 MB`）、App Sandbox 物理零联网的原生 macOS 截图工具，支持端侧离线自动识别敏感信息与内部像素内存物理清零防大模型还原打码。
 - **更多同作者苹果生态开源工具**：[Erosion-CN](https://github.com/Kianuni/Erosion-CN) · [AppleFlow](https://github.com/Kianuni/AppleFlow) · [AppleLens](https://github.com/Kianuni/AppleLens) · [WQGuard](https://github.com/Kianuni/WQGuard) · [Camlo · 开幕](https://github.com/Kianuni/Camlo)
 - **联系与反馈**：[Kianuni@proton.me](mailto:Kianuni@proton.me) · [GitHub Issues](https://github.com/Kianuni/Enkard/issues)
